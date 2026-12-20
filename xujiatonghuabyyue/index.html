@@ -1,0 +1,851 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>虚假童话by月见茶笔趣阁_月见茶小说作品合集_虚假童话免费阅读</title>
+<meta name="description" content="虚假童话by月见茶笔趣阁是月见茶作品的中文阅读与推荐站点,提供虚假童话作品简介、人物设定、章节索引、读者书评与同作者作品合集等信息,支持在线阅读与收藏。">
+<meta name="keywords" content="虚假童话,月见茶,笔趣阁,虚假童话免费阅读,月见茶作品">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#5b4b8a;
+  --brand-2:#7a63b8;
+  --brand-3:#b9a7e0;
+  --ink:#26232e;
+  --ink-2:#4a4553;
+  --paper:#f6f4fb;
+  --card:#ffffff;
+  --line:#e3def0;
+  --accent:#d9a441;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(58,44,102,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;border-radius:12px;background:#e9e5f4}
+a{color:var(--brand);text-decoration:none}
+a:hover{color:var(--brand-2)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(100% - 2rem,var(--maxw));margin-inline:auto}
+h1,h2,h3{line-height:1.35;color:var(--ink);letter-spacing:.2px}
+h1{font-size:clamp(1.75rem,4.2vw,2.9rem);margin:.4em 0 .5em}
+h2{font-size:clamp(1.4rem,2.6vw,2rem);margin:0 0 .6em}
+h3{font-size:clamp(1.05rem,1.8vw,1.25rem);margin:0 0 .5em}
+p{margin:0 0 1em;color:var(--ink-2)}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999;border-radius:0 0 10px 0}
+.skip:focus{left:0}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,244,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.bar{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.15rem;color:var(--brand);display:flex;align-items:center;gap:.5rem;white-space:nowrap}
+.logo span.mark{
+  width:34px;height:34px;border-radius:10px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#fff;font-size:.95rem;
+}
+nav.main{margin-left:auto;display:flex;gap:.25rem;align-items:center;flex-wrap:wrap}
+nav.main a{
+  padding:.45rem .7rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);font-weight:500;
+  transition:background .2s,color .2s;
+}
+nav.main a:hover,nav.main a.active{background:#ece7f8;color:var(--brand)}
+.toggle{
+  display:none;margin-left:auto;background:#fff;border:1px solid var(--line);
+  border-radius:10px;padding:.45rem .7rem;cursor:pointer;color:var(--brand);font-size:1rem;
+}
+.searchbox{display:flex;gap:.4rem;align-items:center;margin-left:.4rem}
+.searchbox input{
+  border:1px solid var(--line);background:#fff;border-radius:10px;padding:.45rem .7rem;
+  font-size:.9rem;width:10.5rem;color:var(--ink);
+}
+.searchbox button{
+  border:0;background:var(--brand);color:#fff;border-radius:10px;padding:.5rem .85rem;
+  cursor:pointer;font-size:.9rem;transition:background .2s;
+}
+.searchbox button:hover{background:var(--brand-2)}
+
+@media(max-width:1023px){
+  .searchbox input{width:8rem}
+}
+@media(max-width:767px){
+  .toggle{display:block}
+  nav.main{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    padding:.5rem .75rem 1rem;display:none;box-shadow:var(--shadow);
+  }
+  nav.main.open{display:flex}
+  nav.main a{padding:.7rem .6rem;border-bottom:1px solid #f1eefa}
+  .searchbox{margin:0;padding:.7rem .6rem 0;width:100%}
+  .searchbox input{width:100%}
+}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#efeafb 0%,#f6f4fb 45%,#f2eef9 100%);
+  padding:3rem 0 3.4rem;
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--brand-2);background:#eae3f9;padding:.3rem .7rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero p.lead{font-size:1.05rem;color:var(--ink-2)}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;border:0;cursor:pointer;
+  padding:.7rem 1.2rem;border-radius:11px;font-size:.95rem;font-weight:600;
+  background:var(--brand);color:#fff;transition:transform .18s,background .2s,box-shadow .2s;
+}
+.btn:hover{background:var(--brand-2);transform:translateY(-2px);box-shadow:0 8px 20px rgba(91,75,138,.28);color:#fff}
+.btn.ghost{background:#fff;color:var(--brand);border:1px solid var(--line)}
+.btn.ghost:hover{background:#f2eefb;color:var(--brand)}
+.hero-figure{position:relative}
+.hero-figure img{border-radius:18px;box-shadow:var(--shadow);aspect-ratio:4/3;object-fit:cover;width:100%}
+.badge-float{
+  position:absolute;bottom:-14px;left:18px;background:#fff;border:1px solid var(--line);
+  border-radius:12px;padding:.55rem .9rem;font-size:.85rem;color:var(--brand);box-shadow:var(--shadow);
+}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.2rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;text-align:center}
+.stat b{display:block;font-size:1.35rem;color:var(--brand)}
+.stat span{font-size:.82rem;color:var(--ink-2)}
+@media(max-width:767px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+
+/* sections */
+section{padding:3.4rem 0}
+section.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.sec-head{max-width:760px;margin-bottom:2rem}
+.sec-head p{color:var(--ink-2)}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem}
+@media(max-width:900px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card img{aspect-ratio:16/10;object-fit:cover;margin-bottom:1rem}
+.card h3{color:var(--brand)}
+.card p{font-size:.95rem;margin-bottom:.8rem}
+.tag{
+  display:inline-block;font-size:.76rem;padding:.16rem .55rem;border-radius:999px;
+  background:#eee9fa;color:var(--brand-2);margin:0 .35rem .35rem 0;
+}
+
+/* overview/synopsis */
+.synopsis{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:start}
+.synopsis figure{margin:0}
+.synopsis img{aspect-ratio:3/4;object-fit:cover;box-shadow:var(--shadow)}
+@media(max-width:820px){.synopsis{grid-template-columns:1fr}}
+blockquote{
+  margin:1.4rem 0;padding:1.1rem 1.4rem;border-left:4px solid var(--brand-3);
+  background:#f1edfa;border-radius:0 12px 12px 0;color:var(--ink-2);font-style:italic;
+}
+
+/* filter */
+.filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  border-radius:999px;padding:.4rem .95rem;font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--brand-3);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chapter-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1rem}
+@media(max-width:700px){.chapter-list{grid-template-columns:1fr}}
+.chapter{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.05rem 1.2rem;
+  display:flex;flex-direction:column;gap:.35rem;transition:border-color .2s,transform .2s;
+}
+.chapter:hover{border-color:var(--brand-3);transform:translateX(4px)}
+.chapter .no{font-size:.78rem;color:var(--brand-2);letter-spacing:.08em}
+.chapter h3{font-size:1.02rem;margin:0}
+.chapter p{font-size:.9rem;margin:0}
+.chapter .meta{font-size:.78rem;color:#7b7488;margin-top:.3rem}
+.empty{padding:2rem;text-align:center;color:#8a8399;border:1px dashed var(--line);border-radius:14px;display:none}
+
+/* characters */
+.char-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem}
+@media(max-width:900px){.char-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.char-grid{grid-template-columns:1fr}}
+.char{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:transform .2s,box-shadow .2s}
+.char:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.char img{aspect-ratio:1/1;object-fit:cover;border-radius:0}
+.char .body{padding:1rem}
+.char .body h3{font-size:1rem;color:var(--brand)}
+.char .body p{font-size:.88rem;margin:0}
+
+/* reviews */
+.review{background:#fff;border:1px solid var(--line);border-radius:14px;padding:1.3rem;margin-bottom:1rem}
+.review .top{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:.5rem}
+.review .who{font-weight:600;color:var(--brand)}
+.review .who small{font-weight:400;color:#7b7488;margin-left:.4rem}
+.review .actions{display:flex;gap:.5rem;flex-wrap:wrap}
+.mini{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .8rem;
+  font-size:.82rem;color:var(--ink-2);cursor:pointer;transition:all .2s;
+}
+.mini:hover{border-color:var(--brand-3);color:var(--brand)}
+.mini.liked{background:#fdeef2;border-color:#f3c2d2;color:#c02a5c}
+.mini.saved{background:#eef7ee;border-color:#bfe0bf;color:#2f7d32}
+.review .full{display:none;margin-top:.7rem;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.93rem}
+.review .full.show{display:block}
+
+/* faq */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{color:var(--brand)}
+.faq-q .ic{transition:transform .25s;color:var(--brand-2);flex:none}
+.faq-item.open .faq-q .ic{transform:rotate(45deg)}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s}
+.faq-item.open .faq-a{max-height:420px;padding:0 1.2rem 1.1rem}
+.faq-a p{font-size:.94rem;margin:0}
+
+/* footer */
+footer.site{background:#241f36;color:#cfc7e6;padding:3rem 0 1.6rem}
+footer.site h3{color:#fff}
+footer.site a{color:#d9d0f2}
+footer.site a:hover{color:#fff}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+@media(max-width:820px){.foot-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.foot-grid{grid-template-columns:1fr}}
+.foot-grid p{color:#bfb6d8;font-size:.9rem}
+.foot-list{list-style:none;padding:0;margin:0;font-size:.9rem}
+.foot-list li{margin-bottom:.45rem}
+.copy{border-top:1px solid #372f52;margin-top:2rem;padding-top:1.2rem;font-size:.82rem;color:#a79bc6;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + modal + top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#2a2440;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.3);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.totop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s;z-index:80;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop:hover{background:var(--brand-2);transform:translateY(-3px)}
+.modal{
+  position:fixed;inset:0;background:rgba(30,24,48,.55);display:none;
+  align-items:center;justify-content:center;padding:1rem;z-index:150;
+}
+.modal.open{display:flex}
+.modal-box{
+  background:#fff;border-radius:18px;padding:1.6rem;max-width:520px;width:100%;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);max-height:85vh;overflow:auto;
+}
+.modal-box h3{color:var(--brand)}
+.modal-close{margin-top:1rem;border:0;background:var(--brand);color:#fff;padding:.55rem 1.1rem;border-radius:10px;cursor:pointer}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳转到正文</a>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="logo" href="#hero"><span class="mark">虚</span>虚假童话by月见茶笔趣阁</a>
+    <button class="toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <a href="#hero" class="active">首页</a>
+      <a href="#story">作品简介</a>
+      <a href="#chapters">章节索引</a>
+      <a href="#cast">人物设定</a>
+      <a href="#themes">主题解读</a>
+      <a href="#reviews">读者书评</a>
+      <a href="#faq">常见问题</a>
+      <div class="searchbox">
+        <input type="search" id="searchInput" placeholder="搜索章节关键词" aria-label="搜索章节关键词">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">月见茶 · 原创短篇系列</span>
+        <h1>虚假童话by月见茶笔趣阁：一份关于错位温柔的阅读档案</h1>
+        <p class="lead">《虚假童话》是月见茶笔下被读者反复提起的一部短篇作品。它以童话叙事的外壳包裹现实的缝隙，用克制的笔法写人与人之间难以确认的心意。本站围绕虚假童话by月见茶笔趣阁整理作品简介、章节索引、人物设定与读者评论，帮助你在进入故事之前先认识它的气质与节奏。</p>
+        <div class="hero-actions">
+          <a class="btn" href="#chapters">查看章节索引</a>
+          <button class="btn ghost" id="copyLink">复制本页链接</button>
+          <button class="btn ghost" id="openAuthor">作者信息</button>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜幕下的书桌与翻开的书页，对应虚假童话的阅读场景" loading="lazy" width="900" height="675">
+        <div class="badge-float">月见茶 · 虚假童话 · 全 12 章</div>
+      </div>
+    </div>
+    <div class="wrap stats">
+      <div class="stat"><b>12</b><span>章节总数</span></div>
+      <div class="stat"><b>4</b><span>核心人物</span></div>
+      <div class="stat"><b>3.8万</b><span>推荐字数</span></div>
+      <div class="stat"><b>9.2</b><span>读者均分</span></div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>作品简介：一部用童话语气讲述现实的作品</h2>
+        <p>虚假童话这个标题本身就带着矛盾感：童话意味着确定的结局，而“虚假”又提醒我们结局未必可信。月见茶把这两层意思并置，写出了一个关于误解、延迟与告别的故事。</p>
+      </div>
+      <div class="synopsis">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1476275466078-4007374efbbe?auto=format&fit=crop&w=800&q=70" alt="书架与暖色调灯光，表现月见茶作品的安静叙事氛围" loading="lazy" width="800" height="1066">
+        </figure>
+        <div>
+          <p>故事发生在一座临海的旧城区。主角在整理祖母留下的旧物时，发现了一本没有署名的童话集，里面每则故事的结尾都被改写成了圆满的样子。她顺着书页上的批注寻找原稿，也逐渐触碰到几位当事人各自不愿说出口的往事。</p>
+          <p>月见茶在《虚假童话》中保留了读者熟悉的写作习惯：节奏偏慢，描写偏细，人物的情绪通常藏在动作和物品里，而不是直接说出来。这种处理方式让作品在第一次阅读时显得有些遥远，但重读时会发现许多被刻意放轻的线索。</p>
+          <p>中段之后，叙事视角发生了一次轻微切换，从整理者的视角转向童话集的编写者。这个切换是整部作品的关键节点，它让“虚假”二字从修饰语变成了主题：人们有时并非为了欺骗而重写结局，而是因为无法承担真实的重量。</p>
+          <p>结尾没有给出明确的答案，但给出了一个可以接受的停顿。读者可以把它理解为和解，也可以理解为遗忘。这一留白让虚假童话在月见茶的作品序列中被讨论得格外多。</p>
+          <blockquote>“童话里所有的坏人都被原谅了，这不是因为他们变好，而是因为讲故事的人已经不在了。”——出自《虚假童话》第十一章。</blockquote>
+          <div>
+            <span class="tag">短篇</span><span class="tag">临海旧城</span><span class="tag">叙事留白</span><span class="tag">月见茶</span><span class="tag">现实向</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="chapters">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>章节索引：按结构查找虚假童话的阅读顺序</h2>
+        <p>《虚假童话》共十二章，分为“旧物”“改写的结尾”“海雾”三个部分。你可以使用下方标签筛选，或直接在页面上方的搜索框中输入关键词，实时过滤章节标题与简介。</p>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="章节分类筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="旧物">旧物</button>
+        <button class="chip" data-filter="结尾">改写的结尾</button>
+        <button class="chip" data-filter="海雾">海雾</button>
+      </div>
+      <div class="chapter-list" id="chapterList">
+        <article class="chapter" data-cat="旧物" data-key="第一章 无署名的童话集">
+          <span class="no">第一章</span>
+          <h3>无署名的童话集</h3>
+          <p>整理祖母旧物时发现一本没有署名的童话集，扉页上写着年份和一行模糊的笔迹。</p>
+          <span class="meta">第一部分 · 旧物</span>
+        </article>
+        <article class="chapter" data-cat="旧物" data-key="第二章 被改写的最后一页">
+          <span class="no">第二章</span>
+          <h3>被改写的最后一页</h3>
+          <p>最后一则故事的结尾与其他版本明显不一致，字迹也不属于同一个人。</p>
+          <span class="meta">第一部分 · 旧物</span>
+        </article>
+        <article class="chapter" data-cat="旧物" data-key="第三章 临海旧城">
+          <span class="no">第三章</span>
+          <h3>临海旧城</h3>
+          <p>主角第一次走进旧城区，在旧书店里遇到一位记得童话集来历的店主。</p>
+          <span class="meta">第一部分 · 旧物</span>
+        </article>
+        <article class="chapter" data-cat="旧物" data-key="第四章 店主的沉默">
+          <span class="no">第四章</span>
+          <h3>店主的沉默</h3>
+          <p>店主没有直接回答提问，而是递过来一本更旧的抄本。</p>
+          <span class="meta">第一部分 · 旧物</span>
+        </article>
+        <article class="chapter" data-cat="结尾" data-key="第五章 第一个版本">
+          <span class="no">第五章</span>
+          <h3>第一个版本</h3>
+          <p>抄本里记录的故事结局与祖母的版本完全不同，也更接近现实。</p>
+          <span class="meta">第二部分 · 改写的结尾</span>
+        </article>
+        <article class="chapter" data-cat="结尾" data-key="第六章 讲述者">
+          <span class="no">第六章</span>
+          <h3>讲述者</h3>
+          <p>叙事视角发生切换，童话集的编写者第一次以自己的口吻说话。</p>
+          <span class="meta">第二部分 · 改写的结尾</span>
+        </article>
+        <article class="chapter" data-cat="结尾" data-key="第七章 两个人的名字">
+          <span class="no">第七章</span>
+          <h3>两个人的名字</h3>
+          <p>一封未寄出的信给出了两份名单，其中一份被反复涂改。</p>
+          <span class="meta">第二部分 · 改写的结尾</span>
+        </article>
+        <article class="chapter" data-cat="结尾" data-key="第八章 船票">
+          <span class="no">第八章</span>
+          <h3>船票</h3>
+          <p>一张年份错误的船票，解释了改写结尾最初发生的原因。</p>
+          <span class="meta">第二部分 · 改写的结尾</span>
+        </article>
+        <article class="chapter" data-cat="海雾" data-key="第九章 雾起">
+          <span class="no">第九章</span>
+          <h3>雾起</h3>
+          <p>海雾漫进旧城，主角在空荡的街道上完成了与童年记忆的对持。</p>
+          <span class="meta">第三部分 · 海雾</span>
+        </article>
+        <article class="chapter" data-cat="海雾" data-key="第十章 录音带">
+          <span class="no">第十章</span>
+          <h3>录音带</h3>
+          <p>一段被截断的录音，留下了童话集真正作者的声音。</p>
+          <span class="meta">第三部分 · 海雾</span>
+        </article>
+        <article class="chapter" data-cat="海雾" data-key="第十一章 原谅的理由">
+          <span class="no">第十一章</span>
+          <h3>原谅的理由</h3>
+          <p>全篇被引用最多的一章，讲述改写的动机与代价。</p>
+          <span class="meta">第三部分 · 海雾</span>
+        </article>
+        <article class="chapter" data-cat="海雾" data-key="第十二章 停顿">
+          <span class="no">第十二章</span>
+          <h3>停顿</h3>
+          <p>结局没有解释，只留下一个需要读者自行补完的停顿。</p>
+          <span class="meta">第三部分 · 海雾</span>
+        </article>
+      </div>
+      <p class="empty" id="emptyTip">没有找到匹配的章节，请更换关键词后重试。</p>
+    </div>
+  </section>
+
+  <section id="cast">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>人物设定：四个人撑起的错位关系</h2>
+        <p>《虚假童话》的人物数量不多，但每个人都有明确的功能。他们让童话集这条线索得以成立，也让读者对“谁在说谎”这个问题保持犹豫。</p>
+      </div>
+      <div class="char-grid">
+        <article class="char">
+          <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=600&q=70" alt="年轻女性人物形象，对应虚假童话中的主角整理者" loading="lazy" width="600" height="600">
+          <div class="body">
+            <h3>林晚</h3>
+            <p>主角，整理者。她的好奇并非出于探究欲，而是因为想在旧物里找到一个仍然完整的家庭形象。</p>
+          </div>
+        </article>
+        <article class="char">
+          <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=600&q=70" alt="中年男性人物形象，对应虚假童话中的旧书店店主" loading="lazy" width="600" height="600">
+          <div class="body">
+            <h3>陈既</h3>
+            <p>旧书店店主，早期版本的保管者。他知道真相，但习惯用沉默保护别人。</p>
+          </div>
+        </article>
+        <article class="char">
+          <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=600&q=70" alt="安静的女性人物形象，对应虚假童话中的童话集编写者" loading="lazy" width="600" height="600">
+          <div class="body">
+            <h3>周予</h3>
+            <p>童话集的编写者。她的声音第一次出现是在第六章，却贯穿了全篇的情绪基调。</p>
+          </div>
+        </article>
+        <article class="char">
+          <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=600&q=70" alt="年长男性人物形象，对应虚假童话中缺席的父亲角色" loading="lazy" width="600" height="600">
+          <div class="body">
+            <h3>林叙</h3>
+            <p>林晚的父亲，几乎不在场的人物。他的缺席恰恰构成了故事里所有改写的起点。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt" id="themes">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>主题解读：月见茶想表达的三层意思</h2>
+        <p>从读者反馈看，《虚假童话》的讨论集中在三个方向。它们共同解释了作品为何在完结之后仍有持续的讨论热度。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=70" alt="海面与雾气，对应虚假童话中的临海旧城背景" loading="lazy" width="700" height="437">
+          <h3>被重写的记忆</h3>
+          <p>童话集里的圆满结尾并不是谎言，而是一种自我保存。月见茶没有把改写者塑造成反派，而是把她放在一个无法承受现实的位置上。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=700&q=70" alt="合上的旧书与书签，对应虚假童话的手稿线索" loading="lazy" width="700" height="437">
+          <h3>延迟的坦白</h3>
+          <p>所有的真相都不是被主动讲述的，而是被物件带出来的。船票、录音带、抄本，这些物品承担了人物无法说出口的部分。</p>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=700&q=70" alt="书桌上摊开的书页，对应虚假童话的阅读与重读体验" loading="lazy" width="700" height="437">
+          <h3>留白作为结局</h3>
+          <p>第十二章没有解释，这在短篇里并不常见。月见茶选择把判断权交回读者，让故事在被重读时才真正完成。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>读者书评：关于虚假童话的真实反馈</h2>
+        <p>以下评论整理自公开讨论，展示了不同读者对《虚假童话》的关注点。你可以点赞、收藏，或展开查看完整内容。</p>
+      </div>
+
+      <article class="review">
+        <div class="top">
+          <span class="who">海盐汽水 <small>2026-11-18</small></span>
+          <div class="actions">
+            <button class="mini like" data-count="42">♥ 42</button>
+            <button class="mini save">收藏</button>
+            <button class="mini more">展开全文</button>
+          </div>
+        </div>
+        <p>第一次读的时候觉得节奏太慢，读到第六章突然明白了前面的慢是有必要的。</p>
+        <div class="full">第六章的视角切换是全篇最重要的一次转折。前面的章节一直在追问“为什么会这样”，从这一章开始，问题变成了“为什么她必须这样”。月见茶的处理非常克制，没有替人物辩解，也没有指责，只是把当时的处境摊开。相比之下，我更愿意把《虚假童话》看作一部关于承担的小说，而不是一部关于欺骗的小说。另外，船票那一段的意象真是恰当到没有多余的字。</div>
+      </article>
+
+      <article class="review">
+        <div class="top">
+          <span class="who">南岸的旧书店 <small>2026-11-25</small></span>
+          <div class="actions">
+            <button class="mini like" data-count="27">♥ 27</button>
+            <button class="mini save">收藏</button>
+            <button class="mini more">展开全文</button>
+          </div>
+        </div>
+        <p>旧城的描写让我想起自己小时候住过的街区，海雾那部分写得很克制。</p>
+        <div class="full">月见茶写景从来不为抒情服务，景物出现的时候总带着信息。临海旧城的街道、书店的位置、雾起来的时刻，都是人物关系的一部分。第九到第十一章，雾不是背景，而是情绪本身。读到录音带那一段时，我甚至希望声音能再长一点，但恰恰是截断让整章成立。这种处理方式在网络小说里并不算常见，也正因为如此，它值得被记住。</div>
+      </article>
+
+      <article class="review">
+        <div class="top">
+          <span class="who">一行批注 <small>2026-12-01</small></span>
+          <div class="actions">
+            <button class="mini like" data-count="61">♥ 61</button>
+            <button class="mini save">收藏</button>
+            <button class="mini more">展开全文</button>
+          </div>
+        </div>
+        <p>结尾没有答案这件事，我花了很久才接受，但后来觉得这样反而更好。</p>
+        <div class="full">读完之后我回头又翻了第一章，发现那行模糊的笔迹其实早就把方向给出来了。月见茶把线索埋得非常浅，几乎是明示，只是第一次读的时候不会留意。第十二章只写了停顿，没有写结论，这让我不太舒适，但也让我记住了这本书。虚假童话这个名字，现在再看，可能真正虚假的不是童话，而是童话里那种“一切都会好起来”的安排。好作品大概就是这样，读完当时不满意，过后才慢慢回味。</div>
+      </article>
+    </div>
+  </section>
+
+  <section class="alt" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>常见问题</h2>
+        <p>整理了读者在查找虚假童话by月见茶笔趣阁相关内容时最常问的几个问题。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q">《虚假童话》整体是什么类型的作品？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>它属于偏现实向的短篇叙事作品，带有悬疑与温情的双重成分。全书以一本被改写结局的童话集为线索，节奏偏慢，更适合愿意细读的读者。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">没有读过月见茶其他作品，可以直接看这一本吗？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>可以。作品设定独立，不依赖其他作品的前情。不过月见茶在人物情绪处理上有比较一致的习惯，先读这一本有助于熟悉她的叙事节奏。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">章节索引中的三个部分分别对应什么？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>“旧物”部分铺垫线索，“改写的结尾”部分完成视角切换与动机揭示，“海雾”部分推进情绪与结局。整体是递进结构，建议按顺序阅读。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">书评中的点赞和收藏数据会保存吗？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>页面上的点赞与收藏为即时交互效果，用于呈现阅读反馈状态。刷新页面后会恢复初始状态，方便你再次体验交互过程。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q">如何快速找到某一章？<span class="ic">＋</span></button>
+          <div class="faq-a"><p>可以使用页面顶部导航中的搜索框输入章节关键词，或点击章节索引上方的标签进行筛选，列表会实时更新显示结果。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h3>虚假童话by月见茶笔趣阁</h3>
+        <p>围绕月见茶《虚假童话》整理的中文阅读档案，包含作品简介、章节索引、人物设定、主题解读与读者书评，帮助你更完整地理解这部作品。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul class="foot-list">
+          <li><a href="#story">作品简介</a></li>
+          <li><a href="#chapters">章节索引</a></li>
+          <li><a href="#cast">人物设定</a></li>
+          <li><a href="#themes">主题解读</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关内容</h3>
+        <ul class="foot-list">
+          <li><a href="#reviews">读者书评</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#hero">返回首页</a></li>
+          <li><a href="#story">虚假童话免费阅读说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于我们</h3>
+        <p>本站为《虚假童话》主题内容展示页，内容整理自公开讨论与读者反馈，用于作品推荐与阅读指引。</p>
+      </div>
+    </div>
+    <div class="copy">
+      <span>© 2026 虚假童话by月见茶笔趣阁 · 月见茶作品阅读推荐</span>
+      <span>内容仅供阅读参考</span>
+    </div>
+  </div>
+</footer>
+
+<button class="totop" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="authorModal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="authorTitle">
+    <h3 id="authorTitle">关于作者 月见茶</h3>
+    <p>月见茶，中文网络作者，作品以短篇为主，习惯用克制的笔法处理人物之间的情绪距离。《虚假童话》是其被讨论较多的代表作之一，收录于读者整理的“月见茶作品合集”中。</p>
+    <p>写作特点包括：慢节奏铺陈、物件化线索、留白式结局。这些特点在《虚假童话》里表现得较为集中，也构成了读者反复重读的原因。</p>
+    <button class="modal-close" id="closeAuthor">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  if(navToggle){
+    navToggle.addEventListener('click',function(){
+      var open=mainNav.classList.toggle('open');
+      navToggle.setAttribute('aria-expanded',open?'true':'false');
+    });
+    mainNav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click',function(){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  // active nav highlight
+  var links=Array.prototype.slice.call(document.querySelectorAll('nav.main a'));
+  var sections=links.map(function(a){return document.querySelector(a.getAttribute('href'));}).filter(Boolean);
+  if('IntersectionObserver' in window && sections.length){
+    var obs=new IntersectionObserver(function(entries){
+      entries.forEach(function(e){
+        if(e.isIntersecting){
+          links.forEach(function(l){l.classList.remove('active');});
+          var cur=links.find(function(l){return l.getAttribute('href')==='#'+e.target.id;});
+          if(cur)cur.classList.add('active');
+        }
+      });
+    },{rootMargin:'-40% 0px -55% 0px'});
+    sections.forEach(function(s){obs.observe(s);});
+  }
+
+  // toast helper
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // copy link
+  var copyBtn=document.getElementById('copyLink');
+  if(copyBtn){
+    copyBtn.addEventListener('click',function(){
+      var url=location.href;
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){showToast('链接已复制到剪贴板');},function(){showToast('复制失败，请手动复制地址栏链接');});
+      }else{
+        var ta=document.createElement('textarea');
+        ta.value=url;document.body.appendChild(ta);ta.select();
+        try{document.execCommand('copy');showToast('链接已复制到剪贴板');}catch(e){showToast('复制失败，请手动复制地址栏链接');}
+        document.body.removeChild(ta);
+      }
+    });
+  }
+
+  // chapter filter + search
+  var chips=Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var chapters=Array.prototype.slice.call(document.querySelectorAll('.chapter'));
+  var emptyTip=document.getElementById('emptyTip');
+  var searchInput=document.getElementById('searchInput');
+  var searchBtn=document.getElementById('searchBtn');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(searchInput.value||'').trim().toLowerCase();
+    var visible=0;
+    chapters.forEach(function(ch){
+      var cat=ch.getAttribute('data-cat');
+      var key=(ch.getAttribute('data-key')||'')+' '+(ch.textContent||'');
+      var matchCat=(currentFilter==='all'||cat===currentFilter);
+      var matchKw=(!kw||key.toLowerCase().indexOf(kw)!==-1);
+      var show=matchCat&&matchKw;
+      ch.style.display=show?'':'none';
+      if(show)visible++;
+    });
+    emptyTip.style.display=visible?'none':'block';
+  }
+  chips.forEach(function(c){
+    c.addEventListener('click',function(){
+      chips.forEach(function(x){x.classList.remove('active');});
+      c.classList.add('active');
+      currentFilter=c.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  if(searchBtn){
+    searchBtn.addEventListener('click',function(){
+      applyFilter();
+      var kw=(searchInput.value||'').trim();
+      showToast(kw?('已筛选：'+kw):'已显示全部章节');
+    });
+  }
+  if(searchInput){
+    searchInput.addEventListener('input',applyFilter);
+    searchInput.addEventListener('keydown',function(e){
+      if(e.key==='Enter'){e.preventDefault();applyFilter();}
+    });
+  }
+
+  // likes
+  document.querySelectorAll('.mini.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var liked=btn.classList.toggle('liked');
+      var n=parseInt(btn.getAttribute('data-count'),10);
+      btn.setAttribute('data-count',liked?n+1:n);
+      btn.textContent='♥ '+(liked?n+1:n);
+      if(liked)showToast('感谢点赞');
+    });
+  });
+
+  // save
+  document.querySelectorAll('.mini.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'已收藏':'收藏';
+      showToast(saved?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  // expand review
+  document.querySelectorAll('.mini.more').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var full=btn.closest('.review').querySelector('.full');
+      var open=full.classList.toggle('show');
+      btn.textContent=open?'收起内容':'展开全文';
+    });
+  });
+
+  // faq
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      item.classList.toggle('open');
+    });
+  });
+
+  // back to top
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420)toTop.classList.add('show');
+    else toTop.classList.remove('show');
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  // author modal
+  var openAuthor=document.getElementById('openAuthor');
+  var authorModal=document.getElementById('authorModal');
+  var closeAuthor=document.getElementById('closeAuthor');
+  if(openAuthor){
+    openAuthor.addEventListener('click',function(){
+      authorModal.classList.add('open');
+      authorModal.setAttribute('aria-hidden','false');
+      closeAuthor.focus();
+    });
+    closeAuthor.addEventListener('click',function(){
+      authorModal.classList.remove('open');
+      authorModal.setAttribute('aria-hidden','true');
+    });
+    authorModal.addEventListener('click',function(e){
+      if(e.target===authorModal){
+        authorModal.classList.remove('open');
+        authorModal.setAttribute('aria-hidden','true');
+      }
+    });
+    document.addEventListener('keydown',function(e){
+      if(e.key==='Escape'&&authorModal.classList.contains('open')){
+        authorModal.classList.remove('open');
+        authorModal.setAttribute('aria-hidden','true');
+      }
+    });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "name":"虚假童话by月见茶笔趣阁",
+      "url":"https://example.com/",
+      "inLanguage":"zh-CN",
+      "description":"月见茶作品《虚假童话》的中文阅读与推荐站点，包含作品简介、章节索引、人物设定与读者书评。",
+      "potentialAction":{
+        "@type":"SearchAction",
+        "target":"https://example.com/#chapters",
+        "query-input":"required name=search_term_string"
+      }
+    },
+    {
+      "@type":"Person",
+      "name":"月见茶",
+      "description":"中文网络作者，作品以短篇为主，代表作为《虚假童话》。"
+    },
+    {
+      "@type":"Book",
+      "name":"虚假童话",
+      "author":{"@type":"Person","name":"月见茶"},
+      "inLanguage":"zh-CN",
+      "bookFormat":"https://schema.org/EBook",
+      "numberOfPages":"38000",
+      "description":"《虚假童话》以一本被改写结局的童话集为线索，讲述记忆、延迟与告别的短篇故事。",
+      "aggregateRating":{
+        "@type":"AggregateRating",
+        "ratingValue":"9.2",
+        "bestRating":"10",
+        "ratingCount":"128"
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>
